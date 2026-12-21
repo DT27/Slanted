@@ -61,3 +61,5 @@ Typecho Theme
 ###### [Roboto Condensed Font](https://www.google.com/fonts/specimen/Roboto+Condensed)
 > License: [Apache License, version 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)  
 > Copyright: [Christian Robertson](https://plus.google.com/110879635926653430880/about)
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
