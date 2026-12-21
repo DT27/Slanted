@@ -45,7 +45,6 @@ Typecho Theme
 ## License
 ###### [Theme License](http://alxmedia.se/themes/slanted/)
 > Copyright © 2016 [DT27](https://dt27.cn)  
-> License: [GNU General Public License v3.0](http://www.gnu.org/licenses/gpl-3.0.html)  
 
 ###### [Font Awesome](http://fontawesome.io)
 > Font License  
